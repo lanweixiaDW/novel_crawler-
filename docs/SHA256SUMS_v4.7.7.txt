@@ -1,0 +1,2 @@
+45c5af7d7552412b695669faf374d67faae4254ff8dde2451a47efdf5ec3fa07  novel-crawler-v4.7.7-windows-x64.exe
+8404e472a4573240609b73d84424d05ec1fe284313a2344fd8f14dea55f50733  novel-crawler-v4.7.7-user-guide.docx
