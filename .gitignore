@@ -14,3 +14,6 @@
 !.github/
 !.github/ISSUE_TEMPLATE/
 !.github/ISSUE_TEMPLATE/bug_report.md
+
+!docs/SHA256SUMS_v4.7.7.txt
+!docs/novel-crawler-v4.7.7-user-guide.docx
